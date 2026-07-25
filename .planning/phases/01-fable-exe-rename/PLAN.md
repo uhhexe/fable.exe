@@ -73,11 +73,20 @@ Expected: validation succeeds with no warnings.
 **Surfaces:**
 - GitHub PR, repository settings, Pages, release, local installed plugin
 
-- [ ] **Step 1: Open one PR and confirm it is mergeable**
-- [ ] **Step 2: Merge the PR and rename the repository to `fable.exe`**
-- [ ] **Step 3: Update description/homepage and publish release `v2.0.0`**
-- [ ] **Step 4: Verify the new Pages page and social card**
+- [x] **Step 1: Open one PR and confirm it is mergeable**
+- [x] **Step 2: Merge the PR and rename the repository to `fable.exe`**
+- [x] **Step 3: Update description/homepage and publish release `v2.0.0`**
+- [x] **Step 4: Verify the new Pages page and social card**
 - [ ] **Step 5: Clean-install `fable-exe@fable-exe` from `uhhexe/fable.exe` and migrate the live local installation**
+
+Re-verified 2026-07-25 (checkbox catch-up, no repo changes): PR #4
+"fable.exe: publish the v2 rename" merged 2026-07-12; `gh repo view` confirms
+`nameWithOwner: uhhexe/fable.exe`, description and homepage
+(`https://uhhexe.github.io/fable.exe/`) both set; `gh release list` shows
+`v2.0.0` published 2026-07-12 (Latest); Pages URL returns HTTP 200. Step 5
+left unchecked — `~/.claude/plugins/cache/` has both `fable-exe` and the old
+`fable` present locally, so old-install cleanup isn't confirmed either way;
+that's a local-machine check, not a repo one.
 - [ ] **Step 6: Confirm main, tag, release, and installed skill inventory**
 
 Run: `gh release view v2.0.0 --repo uhhexe/fable.exe --json tagName,targetCommitish,url`
